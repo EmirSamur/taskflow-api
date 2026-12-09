@@ -75,9 +75,13 @@ Koleksiyondaki `baseUrl` değişkeni `http://localhost:3000/api` olarak ayarlıd
 
 Koleksiyonda toplam **41 istek** bulunur ve hepsi otomatik test kontrolü içerir.
 
+### Sonuç
+
+Collection Runner ile koleksiyonun tamamı çalıştırılmış, **96 testin 96'sı başarılı** olmuştur (Failed: 0, ortalama cevap süresi 8 ms).
+
 ### Ekran görüntüleri
 
-Postman test ekran görüntüleri [`docs/screenshots`](screenshots) klasöründedir.
+Tüm Postman test ekran görüntüleri ve açıklamaları [`docs/screenshots`](screenshots) klasöründedir.
 
 ---
 

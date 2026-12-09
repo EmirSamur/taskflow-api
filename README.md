@@ -317,7 +317,15 @@ Konsol ya da dosya loglaması `.env` içindeki `LOG_TO_CONSOLE` ve `LOG_TO_FILE`
 
 Koleksiyondaki her istekte otomatik kontroller vardır (durum kodu, dönen veri). Sonuçlar Postman'de **Test Results** sekmesinde görünür.
 
-Postman test ekran görüntüleri: [docs/screenshots](docs/screenshots)
+**Sonuç: 41 istek, 96 test, 0 hata.**
+
+![Postman Collection Runner](docs/screenshots/09-collection-runner-1.png)
+
+Görev ekleme, listeleme, detay, güncelleme ve silme isteklerinin tek tek ekran görüntüleri: [docs/screenshots](docs/screenshots)
+
+Logger middleware'in test sırasındaki konsol çıktısı:
+
+![Logger çıktısı](docs/screenshots/13-logger.png)
 
 ### Otomatik testler
 
