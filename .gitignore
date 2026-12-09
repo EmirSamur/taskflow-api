@@ -1,0 +1,8 @@
+node_modules/
+.env
+logs/*.log
+data/db.json
+data/*.tmp
+data/test-*.json
+coverage/
+.DS_Store

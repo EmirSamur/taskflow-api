@@ -1,0 +1,29 @@
+{
+  "counters": { "users": 5, "projects": 3, "tasks": 12 },
+  "users": [
+    { "id": 1, "name": "Musa Yılmaz", "username": "musa", "email": "musa@taskflow.dev", "role": "developer", "createdAt": "2026-11-02T09:00:00.000Z", "updatedAt": "2026-11-02T09:00:00.000Z" },
+    { "id": 2, "name": "Elif Kaya", "username": "elif", "email": "elif@taskflow.dev", "role": "designer", "createdAt": "2026-11-02T09:05:00.000Z", "updatedAt": "2026-11-02T09:05:00.000Z" },
+    { "id": 3, "name": "Ahmet Demir", "username": "ahmet", "email": "ahmet@taskflow.dev", "role": "developer", "createdAt": "2026-11-02T09:10:00.000Z", "updatedAt": "2026-11-02T09:10:00.000Z" },
+    { "id": 4, "name": "Zeynep Arslan", "username": "zeynep", "email": "zeynep@taskflow.dev", "role": "tester", "createdAt": "2026-11-02T09:15:00.000Z", "updatedAt": "2026-11-02T09:15:00.000Z" },
+    { "id": 5, "name": "Burak Şahin", "username": "burak", "email": "burak@taskflow.dev", "role": "manager", "createdAt": "2026-11-02T09:20:00.000Z", "updatedAt": "2026-11-02T09:20:00.000Z" }
+  ],
+  "projects": [
+    { "id": 1, "name": "E-Ticaret Mobil Uygulaması", "description": "Android ve iOS için alışveriş uygulaması", "status": "active", "owner": "burak", "createdAt": "2026-11-03T08:00:00.000Z", "updatedAt": "2026-11-03T08:00:00.000Z" },
+    { "id": 2, "name": "Kurumsal Web Sitesi", "description": "Şirket tanıtım sitesinin yenilenmesi", "status": "active", "owner": "elif", "createdAt": "2026-11-04T08:00:00.000Z", "updatedAt": "2026-11-04T08:00:00.000Z" },
+    { "id": 3, "name": "Backend Altyapı Göçü", "description": "Eski servislerin Node.js'e taşınması", "status": "on-hold", "owner": "musa", "createdAt": "2026-11-05T08:00:00.000Z", "updatedAt": "2026-11-05T08:00:00.000Z" }
+  ],
+  "tasks": [
+    { "id": 1, "title": "Login API endpoint'inin yazılması", "description": "JWT tabanlı giriş servisi backend tarafında hazırlanacak", "status": "completed", "priority": "high", "assignee": "musa", "projectId": 1, "dueDate": "2026-11-20", "completedAt": "2026-11-18T14:30:00.000Z", "createdAt": "2026-11-06T09:00:00.000Z", "updatedAt": "2026-11-18T14:30:00.000Z" },
+    { "id": 2, "title": "Ürün listeleme ekranı tasarımı", "description": "Mobil uygulama için ürün kartları ve filtre alanı", "status": "completed", "priority": "medium", "assignee": "elif", "projectId": 1, "dueDate": "2026-11-25", "completedAt": "2026-11-24T16:00:00.000Z", "createdAt": "2026-11-06T10:00:00.000Z", "updatedAt": "2026-11-24T16:00:00.000Z" },
+    { "id": 3, "title": "Sepet servisinin geliştirilmesi", "description": "Sepete ekleme, çıkarma ve toplam tutar hesaplama backend servisi", "status": "in-progress", "priority": "high", "assignee": "ahmet", "projectId": 1, "dueDate": "2026-12-15", "completedAt": null, "createdAt": "2026-11-10T09:00:00.000Z", "updatedAt": "2026-12-01T11:00:00.000Z" },
+    { "id": 4, "title": "Ödeme akışının test edilmesi", "description": "Başarılı ve başarısız ödeme senaryoları test edilecek", "status": "pending", "priority": "high", "assignee": "zeynep", "projectId": 1, "dueDate": "2026-12-20", "completedAt": null, "createdAt": "2026-11-12T09:00:00.000Z", "updatedAt": "2026-11-12T09:00:00.000Z" },
+    { "id": 5, "title": "Ana sayfa hero bölümü", "description": "Kurumsal sitenin giriş bölümü için yeni tasarım", "status": "in-progress", "priority": "medium", "assignee": "elif", "projectId": 2, "dueDate": "2026-12-12", "completedAt": null, "createdAt": "2026-11-14T09:00:00.000Z", "updatedAt": "2026-11-30T10:00:00.000Z" },
+    { "id": 6, "title": "İletişim formu backend entegrasyonu", "description": "Form verilerinin e-posta olarak iletilmesi", "status": "pending", "priority": "medium", "assignee": "musa", "projectId": 2, "dueDate": "2026-12-05", "completedAt": null, "createdAt": "2026-11-15T09:00:00.000Z", "updatedAt": "2026-11-15T09:00:00.000Z" },
+    { "id": 7, "title": "SEO meta etiketlerinin düzenlenmesi", "description": null, "status": "pending", "priority": "low", "assignee": "ahmet", "projectId": 2, "dueDate": "2027-01-10", "completedAt": null, "createdAt": "2026-11-16T09:00:00.000Z", "updatedAt": "2026-11-16T09:00:00.000Z" },
+    { "id": 8, "title": "Eski PHP servislerinin analizi", "description": "Taşınacak backend servislerinin listesi çıkarılacak", "status": "completed", "priority": "medium", "assignee": "musa", "projectId": 3, "dueDate": "2026-11-15", "completedAt": "2026-11-14T12:00:00.000Z", "createdAt": "2026-11-07T09:00:00.000Z", "updatedAt": "2026-11-14T12:00:00.000Z" },
+    { "id": 9, "title": "Veritabanı yedekleme planı", "description": "Göç öncesi tüm verilerin yedeklenmesi", "status": "pending", "priority": "high", "assignee": "burak", "projectId": 3, "dueDate": "2026-12-01", "completedAt": null, "createdAt": "2026-11-18T09:00:00.000Z", "updatedAt": "2026-11-18T09:00:00.000Z" },
+    { "id": 10, "title": "Regresyon test senaryolarının yazılması", "description": "Kritik akışlar için test dokümanı", "status": "in-progress", "priority": "low", "assignee": "zeynep", "projectId": 2, "dueDate": "2026-12-30", "completedAt": null, "createdAt": "2026-11-20T09:00:00.000Z", "updatedAt": "2026-12-02T09:00:00.000Z" },
+    { "id": 11, "title": "Sprint planlama toplantısı", "description": "Aralık sprinti için görev dağılımı", "status": "completed", "priority": "low", "assignee": "burak", "projectId": null, "dueDate": "2026-12-01", "completedAt": "2026-12-01T15:00:00.000Z", "createdAt": "2026-11-25T09:00:00.000Z", "updatedAt": "2026-12-01T15:00:00.000Z" },
+    { "id": 12, "title": "Logger middleware dokümantasyonu", "description": "Log formatı ve log dosyasının konumu README'ye eklenecek", "status": "pending", "priority": "low", "assignee": null, "projectId": 3, "dueDate": null, "completedAt": null, "createdAt": "2026-12-02T09:00:00.000Z", "updatedAt": "2026-12-02T09:00:00.000Z" }
+  ]
+}
